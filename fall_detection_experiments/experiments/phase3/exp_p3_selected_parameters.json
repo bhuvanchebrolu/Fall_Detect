@@ -1,0 +1,1060 @@
+{
+  "timestamp_utc": "2026-12-02T15:38:31.984039+00:00",
+  "experiment_fingerprint": "06fe0fbda5f5305a29fa70c7",
+  "inner_val_verification": [
+    {
+      "fold": 1,
+      "val_windows": 2716,
+      "val_f1_cm_exact_match": true,
+      "tp": 396,
+      "fp": 45,
+      "fn": 79,
+      "tn": 2196
+    },
+    {
+      "fold": 2,
+      "val_windows": 2379,
+      "val_f1_cm_exact_match": true,
+      "tp": 272,
+      "fp": 23,
+      "fn": 55,
+      "tn": 2029
+    },
+    {
+      "fold": 3,
+      "val_windows": 2415,
+      "val_f1_cm_exact_match": true,
+      "tp": 279,
+      "fp": 41,
+      "fn": 40,
+      "tn": 2055
+    },
+    {
+      "fold": 4,
+      "val_windows": 2433,
+      "val_f1_cm_exact_match": true,
+      "tp": 274,
+      "fp": 47,
+      "fn": 46,
+      "tn": 2066
+    },
+    {
+      "fold": 5,
+      "val_windows": 2521,
+      "val_f1_cm_exact_match": true,
+      "tp": 279,
+      "fp": 56,
+      "fn": 40,
+      "tn": 2146
+    }
+  ],
+  "temperatures_per_fold": {
+    "fold_1": 0.900131,
+    "fold_2": 0.979135,
+    "fold_3": 0.865287,
+    "fold_4": 0.942533,
+    "fold_5": 0.875911
+  },
+  "selected_parameters": {
+    "A1_uncal_event_tuned_single__single__ev98": {
+      "fold_1": {
+        "T": 1.0,
+        "params": {
+          "thr": 0.775
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 1.0,
+        "inner_val_pure_adl_ep_per_hr": 16.76
+      },
+      "fold_2": {
+        "T": 1.0,
+        "params": {
+          "thr": 0.95
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 1.0,
+        "inner_val_pure_adl_ep_per_hr": 9.1
+      },
+      "fold_3": {
+        "T": 1.0,
+        "params": {
+          "thr": 0.825
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 0.98,
+        "inner_val_pure_adl_ep_per_hr": 27.66
+      },
+      "fold_4": {
+        "T": 1.0,
+        "params": {
+          "thr": 0.925
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 0.98,
+        "inner_val_pure_adl_ep_per_hr": 25.06
+      },
+      "fold_5": {
+        "T": 1.0,
+        "params": {
+          "thr": 0.875
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 1.0,
+        "inner_val_pure_adl_ep_per_hr": 36.3
+      }
+    },
+    "A1_uncal_event_tuned_single__single__ev100": {
+      "fold_1": {
+        "T": 1.0,
+        "params": {
+          "thr": 0.775
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 1.0,
+        "inner_val_pure_adl_ep_per_hr": 16.76
+      },
+      "fold_2": {
+        "T": 1.0,
+        "params": {
+          "thr": 0.95
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 1.0,
+        "inner_val_pure_adl_ep_per_hr": 9.1
+      },
+      "fold_3": {
+        "T": 1.0,
+        "params": {
+          "thr": 0.775
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 1.0,
+        "inner_val_pure_adl_ep_per_hr": 35.96
+      },
+      "fold_4": {
+        "T": 1.0,
+        "params": {
+          "thr": 0.9
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 1.0,
+        "inner_val_pure_adl_ep_per_hr": 33.42
+      },
+      "fold_5": {
+        "T": 1.0,
+        "params": {
+          "thr": 0.875
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 1.0,
+        "inner_val_pure_adl_ep_per_hr": 36.3
+      }
+    },
+    "A1_temporal_only__consec2__ev98": {
+      "fold_1": {
+        "T": 1.0,
+        "params": {
+          "thr": 0.425
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 0.9867,
+        "inner_val_pure_adl_ep_per_hr": 25.13
+      },
+      "fold_2": {
+        "T": 1.0,
+        "params": {
+          "thr": 0.95
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 0.98,
+        "inner_val_pure_adl_ep_per_hr": 3.03
+      },
+      "fold_3": {
+        "T": 1.0,
+        "params": {
+          "thr": 0.725
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 0.98,
+        "inner_val_pure_adl_ep_per_hr": 16.59
+      },
+      "fold_4": {
+        "T": 1.0,
+        "params": {
+          "thr": 0.9
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 1.0,
+        "inner_val_pure_adl_ep_per_hr": 2.78
+      },
+      "fold_5": {
+        "T": 1.0,
+        "params": {
+          "thr": 0.8
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 0.98,
+        "inner_val_pure_adl_ep_per_hr": 20.74
+      }
+    },
+    "A1_temporal_only__consec2__ev100": {
+      "fold_1": {
+        "T": 1.0,
+        "params": {
+          "thr": 0.225
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 1.0,
+        "inner_val_pure_adl_ep_per_hr": 61.44
+      },
+      "fold_2": {
+        "T": 1.0,
+        "params": {
+          "thr": 0.425
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 1.0,
+        "inner_val_pure_adl_ep_per_hr": 48.54
+      },
+      "fold_3": {
+        "T": 1.0,
+        "params": {
+          "thr": 0.15
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 1.0,
+        "inner_val_pure_adl_ep_per_hr": 124.46
+      },
+      "fold_4": {
+        "T": 1.0,
+        "params": {
+          "thr": 0.9
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 1.0,
+        "inner_val_pure_adl_ep_per_hr": 2.78
+      },
+      "fold_5": {
+        "T": 1.0,
+        "params": {
+          "thr": 0.425
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 1.0,
+        "inner_val_pure_adl_ep_per_hr": 49.26
+      }
+    },
+    "A1_temporal_only__k2of3__ev98": {
+      "fold_1": {
+        "T": 1.0,
+        "params": {
+          "thr": 0.55
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 0.9867,
+        "inner_val_pure_adl_ep_per_hr": 13.96
+      },
+      "fold_2": {
+        "T": 1.0,
+        "params": {
+          "thr": 0.95
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 0.98,
+        "inner_val_pure_adl_ep_per_hr": 3.03
+      },
+      "fold_3": {
+        "T": 1.0,
+        "params": {
+          "thr": 0.75
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 0.98,
+        "inner_val_pure_adl_ep_per_hr": 16.59
+      },
+      "fold_4": {
+        "T": 1.0,
+        "params": {
+          "thr": 0.9
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 1.0,
+        "inner_val_pure_adl_ep_per_hr": 2.78
+      },
+      "fold_5": {
+        "T": 1.0,
+        "params": {
+          "thr": 0.8
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 0.98,
+        "inner_val_pure_adl_ep_per_hr": 20.74
+      }
+    },
+    "A1_temporal_only__k2of3__ev100": {
+      "fold_1": {
+        "T": 1.0,
+        "params": {
+          "thr": 0.45
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 1.0,
+        "inner_val_pure_adl_ep_per_hr": 25.13
+      },
+      "fold_2": {
+        "T": 1.0,
+        "params": {
+          "thr": 0.425
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 1.0,
+        "inner_val_pure_adl_ep_per_hr": 45.5
+      },
+      "fold_3": {
+        "T": 1.0,
+        "params": {
+          "thr": 0.425
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 1.0,
+        "inner_val_pure_adl_ep_per_hr": 49.78
+      },
+      "fold_4": {
+        "T": 1.0,
+        "params": {
+          "thr": 0.9
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 1.0,
+        "inner_val_pure_adl_ep_per_hr": 2.78
+      },
+      "fold_5": {
+        "T": 1.0,
+        "params": {
+          "thr": 0.725
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 1.0,
+        "inner_val_pure_adl_ep_per_hr": 25.93
+      }
+    },
+    "A1_temporal_only__ema__ev98": {
+      "fold_1": {
+        "T": 1.0,
+        "params": {
+          "alpha": 0.7,
+          "thr": 0.675
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 0.9867,
+        "inner_val_pure_adl_ep_per_hr": 11.17
+      },
+      "fold_2": {
+        "T": 1.0,
+        "params": {
+          "alpha": 0.4,
+          "thr": 0.85
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 0.98,
+        "inner_val_pure_adl_ep_per_hr": 0.0
+      },
+      "fold_3": {
+        "T": 1.0,
+        "params": {
+          "alpha": 0.4,
+          "thr": 0.675
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 0.98,
+        "inner_val_pure_adl_ep_per_hr": 5.53
+      },
+      "fold_4": {
+        "T": 1.0,
+        "params": {
+          "alpha": 0.5,
+          "thr": 0.875
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 0.98,
+        "inner_val_pure_adl_ep_per_hr": 8.35
+      },
+      "fold_5": {
+        "T": 1.0,
+        "params": {
+          "alpha": 0.4,
+          "thr": 0.725
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 0.98,
+        "inner_val_pure_adl_ep_per_hr": 5.19
+      }
+    },
+    "A1_temporal_only__ema__ev100": {
+      "fold_1": {
+        "T": 1.0,
+        "params": {
+          "alpha": 0.4,
+          "thr": 0.45
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 1.0,
+        "inner_val_pure_adl_ep_per_hr": 19.55
+      },
+      "fold_2": {
+        "T": 1.0,
+        "params": {
+          "alpha": 0.7,
+          "thr": 0.75
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 1.0,
+        "inner_val_pure_adl_ep_per_hr": 15.17
+      },
+      "fold_3": {
+        "T": 1.0,
+        "params": {
+          "alpha": 0.4,
+          "thr": 0.375
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 1.0,
+        "inner_val_pure_adl_ep_per_hr": 49.78
+      },
+      "fold_4": {
+        "T": 1.0,
+        "params": {
+          "alpha": 0.7,
+          "thr": 0.9
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 1.0,
+        "inner_val_pure_adl_ep_per_hr": 8.35
+      },
+      "fold_5": {
+        "T": 1.0,
+        "params": {
+          "alpha": 0.4,
+          "thr": 0.6
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 1.0,
+        "inner_val_pure_adl_ep_per_hr": 25.93
+      }
+    },
+    "A1_temporal_only__ema_hyst__ev98": {
+      "fold_1": {
+        "T": 1.0,
+        "params": {
+          "alpha": 0.7,
+          "thr_on": 0.675,
+          "thr_off": 0.575
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 0.9867,
+        "inner_val_pure_adl_ep_per_hr": 11.17
+      },
+      "fold_2": {
+        "T": 1.0,
+        "params": {
+          "alpha": 0.6,
+          "thr_on": 0.95,
+          "thr_off": 0.75
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 0.98,
+        "inner_val_pure_adl_ep_per_hr": 0.0
+      },
+      "fold_3": {
+        "T": 1.0,
+        "params": {
+          "alpha": 0.4,
+          "thr_on": 0.675,
+          "thr_off": 0.575
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 0.98,
+        "inner_val_pure_adl_ep_per_hr": 5.53
+      },
+      "fold_4": {
+        "T": 1.0,
+        "params": {
+          "alpha": 0.5,
+          "thr_on": 0.875,
+          "thr_off": 0.675
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 0.98,
+        "inner_val_pure_adl_ep_per_hr": 8.35
+      },
+      "fold_5": {
+        "T": 1.0,
+        "params": {
+          "alpha": 0.4,
+          "thr_on": 0.725,
+          "thr_off": 0.575
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 0.98,
+        "inner_val_pure_adl_ep_per_hr": 5.19
+      }
+    },
+    "A1_temporal_only__ema_hyst__ev100": {
+      "fold_1": {
+        "T": 1.0,
+        "params": {
+          "alpha": 0.4,
+          "thr_on": 0.45,
+          "thr_off": 0.35
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 1.0,
+        "inner_val_pure_adl_ep_per_hr": 19.55
+      },
+      "fold_2": {
+        "T": 1.0,
+        "params": {
+          "alpha": 0.7,
+          "thr_on": 0.75,
+          "thr_off": 0.65
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 1.0,
+        "inner_val_pure_adl_ep_per_hr": 15.17
+      },
+      "fold_3": {
+        "T": 1.0,
+        "params": {
+          "alpha": 0.4,
+          "thr_on": 0.375,
+          "thr_off": 0.175
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 1.0,
+        "inner_val_pure_adl_ep_per_hr": 47.02
+      },
+      "fold_4": {
+        "T": 1.0,
+        "params": {
+          "alpha": 0.4,
+          "thr_on": 0.8,
+          "thr_off": 0.65
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 1.0,
+        "inner_val_pure_adl_ep_per_hr": 8.35
+      },
+      "fold_5": {
+        "T": 1.0,
+        "params": {
+          "alpha": 0.4,
+          "thr_on": 0.6,
+          "thr_off": 0.5
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 1.0,
+        "inner_val_pure_adl_ep_per_hr": 25.93
+      }
+    },
+    "A2_calibration_only__single__ev98": {
+      "fold_1": {
+        "T": 0.90013,
+        "params": {
+          "thr": 0.8
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 1.0,
+        "inner_val_pure_adl_ep_per_hr": 16.76
+      },
+      "fold_2": {
+        "T": 0.97914,
+        "params": {
+          "thr": 0.95
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 1.0,
+        "inner_val_pure_adl_ep_per_hr": 9.1
+      },
+      "fold_3": {
+        "T": 0.86529,
+        "params": {
+          "thr": 0.85
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 0.98,
+        "inner_val_pure_adl_ep_per_hr": 27.66
+      },
+      "fold_4": {
+        "T": 0.94253,
+        "params": {
+          "thr": 0.95
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 0.98,
+        "inner_val_pure_adl_ep_per_hr": 19.49
+      },
+      "fold_5": {
+        "T": 0.87591,
+        "params": {
+          "thr": 0.9
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 1.0,
+        "inner_val_pure_adl_ep_per_hr": 36.3
+      }
+    },
+    "A2_calibration_only__single__ev100": {
+      "fold_1": {
+        "T": 0.90013,
+        "params": {
+          "thr": 0.8
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 1.0,
+        "inner_val_pure_adl_ep_per_hr": 16.76
+      },
+      "fold_2": {
+        "T": 0.97914,
+        "params": {
+          "thr": 0.95
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 1.0,
+        "inner_val_pure_adl_ep_per_hr": 9.1
+      },
+      "fold_3": {
+        "T": 0.86529,
+        "params": {
+          "thr": 0.8
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 1.0,
+        "inner_val_pure_adl_ep_per_hr": 41.49
+      },
+      "fold_4": {
+        "T": 0.94253,
+        "params": {
+          "thr": 0.925
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 1.0,
+        "inner_val_pure_adl_ep_per_hr": 25.06
+      },
+      "fold_5": {
+        "T": 0.87591,
+        "params": {
+          "thr": 0.9
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 1.0,
+        "inner_val_pure_adl_ep_per_hr": 36.3
+      }
+    },
+    "A3_cal_plus_temporal__consec2__ev98": {
+      "fold_1": {
+        "T": 0.90013,
+        "params": {
+          "thr": 0.45
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 0.9867,
+        "inner_val_pure_adl_ep_per_hr": 19.55
+      },
+      "fold_2": {
+        "T": 0.97914,
+        "params": {
+          "thr": 0.95
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 0.98,
+        "inner_val_pure_adl_ep_per_hr": 3.03
+      },
+      "fold_3": {
+        "T": 0.86529,
+        "params": {
+          "thr": 0.775
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 0.98,
+        "inner_val_pure_adl_ep_per_hr": 16.59
+      },
+      "fold_4": {
+        "T": 0.94253,
+        "params": {
+          "thr": 0.9
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 1.0,
+        "inner_val_pure_adl_ep_per_hr": 8.35
+      },
+      "fold_5": {
+        "T": 0.87591,
+        "params": {
+          "thr": 0.85
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 0.98,
+        "inner_val_pure_adl_ep_per_hr": 20.74
+      }
+    },
+    "A3_cal_plus_temporal__consec2__ev100": {
+      "fold_1": {
+        "T": 0.90013,
+        "params": {
+          "thr": 0.2
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 1.0,
+        "inner_val_pure_adl_ep_per_hr": 61.44
+      },
+      "fold_2": {
+        "T": 0.97914,
+        "params": {
+          "thr": 0.425
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 1.0,
+        "inner_val_pure_adl_ep_per_hr": 48.54
+      },
+      "fold_3": {
+        "T": 0.86529,
+        "params": {
+          "thr": 0.775
+        },
+        "inner_val_constraint_met": false,
+        "inner_val_event_recall": 0.98,
+        "inner_val_pure_adl_ep_per_hr": 16.59
+      },
+      "fold_4": {
+        "T": 0.94253,
+        "params": {
+          "thr": 0.9
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 1.0,
+        "inner_val_pure_adl_ep_per_hr": 8.35
+      },
+      "fold_5": {
+        "T": 0.87591,
+        "params": {
+          "thr": 0.45
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 1.0,
+        "inner_val_pure_adl_ep_per_hr": 44.07
+      }
+    },
+    "A3_cal_plus_temporal__k2of3__ev98": {
+      "fold_1": {
+        "T": 0.90013,
+        "params": {
+          "thr": 0.55
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 0.9867,
+        "inner_val_pure_adl_ep_per_hr": 13.96
+      },
+      "fold_2": {
+        "T": 0.97914,
+        "params": {
+          "thr": 0.95
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 0.98,
+        "inner_val_pure_adl_ep_per_hr": 3.03
+      },
+      "fold_3": {
+        "T": 0.86529,
+        "params": {
+          "thr": 0.775
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 0.98,
+        "inner_val_pure_adl_ep_per_hr": 16.59
+      },
+      "fold_4": {
+        "T": 0.94253,
+        "params": {
+          "thr": 0.9
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 1.0,
+        "inner_val_pure_adl_ep_per_hr": 8.35
+      },
+      "fold_5": {
+        "T": 0.87591,
+        "params": {
+          "thr": 0.85
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 0.98,
+        "inner_val_pure_adl_ep_per_hr": 20.74
+      }
+    },
+    "A3_cal_plus_temporal__k2of3__ev100": {
+      "fold_1": {
+        "T": 0.90013,
+        "params": {
+          "thr": 0.45
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 1.0,
+        "inner_val_pure_adl_ep_per_hr": 19.55
+      },
+      "fold_2": {
+        "T": 0.97914,
+        "params": {
+          "thr": 0.425
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 1.0,
+        "inner_val_pure_adl_ep_per_hr": 45.5
+      },
+      "fold_3": {
+        "T": 0.86529,
+        "params": {
+          "thr": 0.4
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 1.0,
+        "inner_val_pure_adl_ep_per_hr": 52.55
+      },
+      "fold_4": {
+        "T": 0.94253,
+        "params": {
+          "thr": 0.9
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 1.0,
+        "inner_val_pure_adl_ep_per_hr": 8.35
+      },
+      "fold_5": {
+        "T": 0.87591,
+        "params": {
+          "thr": 0.75
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 1.0,
+        "inner_val_pure_adl_ep_per_hr": 25.93
+      }
+    },
+    "A3_cal_plus_temporal__ema__ev98": {
+      "fold_1": {
+        "T": 0.90013,
+        "params": {
+          "alpha": 0.7,
+          "thr": 0.7
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 0.9867,
+        "inner_val_pure_adl_ep_per_hr": 11.17
+      },
+      "fold_2": {
+        "T": 0.97914,
+        "params": {
+          "alpha": 0.4,
+          "thr": 0.85
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 0.98,
+        "inner_val_pure_adl_ep_per_hr": 0.0
+      },
+      "fold_3": {
+        "T": 0.86529,
+        "params": {
+          "alpha": 0.4,
+          "thr": 0.7
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 0.98,
+        "inner_val_pure_adl_ep_per_hr": 5.53
+      },
+      "fold_4": {
+        "T": 0.94253,
+        "params": {
+          "alpha": 0.4,
+          "thr": 0.825
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 0.98,
+        "inner_val_pure_adl_ep_per_hr": 5.57
+      },
+      "fold_5": {
+        "T": 0.87591,
+        "params": {
+          "alpha": 0.4,
+          "thr": 0.75
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 0.98,
+        "inner_val_pure_adl_ep_per_hr": 5.19
+      }
+    },
+    "A3_cal_plus_temporal__ema__ev100": {
+      "fold_1": {
+        "T": 0.90013,
+        "params": {
+          "alpha": 0.4,
+          "thr": 0.45
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 1.0,
+        "inner_val_pure_adl_ep_per_hr": 19.55
+      },
+      "fold_2": {
+        "T": 0.97914,
+        "params": {
+          "alpha": 0.7,
+          "thr": 0.75
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 1.0,
+        "inner_val_pure_adl_ep_per_hr": 15.17
+      },
+      "fold_3": {
+        "T": 0.86529,
+        "params": {
+          "alpha": 0.4,
+          "thr": 0.375
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 1.0,
+        "inner_val_pure_adl_ep_per_hr": 49.78
+      },
+      "fold_4": {
+        "T": 0.94253,
+        "params": {
+          "alpha": 0.7,
+          "thr": 0.9
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 1.0,
+        "inner_val_pure_adl_ep_per_hr": 8.35
+      },
+      "fold_5": {
+        "T": 0.87591,
+        "params": {
+          "alpha": 0.4,
+          "thr": 0.6
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 1.0,
+        "inner_val_pure_adl_ep_per_hr": 25.93
+      }
+    },
+    "A3_cal_plus_temporal__ema_hyst__ev98": {
+      "fold_1": {
+        "T": 0.90013,
+        "params": {
+          "alpha": 0.7,
+          "thr_on": 0.7,
+          "thr_off": 0.55
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 0.9867,
+        "inner_val_pure_adl_ep_per_hr": 11.17
+      },
+      "fold_2": {
+        "T": 0.97914,
+        "params": {
+          "alpha": 0.6,
+          "thr_on": 0.95,
+          "thr_off": 0.75
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 0.98,
+        "inner_val_pure_adl_ep_per_hr": 0.0
+      },
+      "fold_3": {
+        "T": 0.86529,
+        "params": {
+          "alpha": 0.4,
+          "thr_on": 0.7,
+          "thr_off": 0.6
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 0.98,
+        "inner_val_pure_adl_ep_per_hr": 5.53
+      },
+      "fold_4": {
+        "T": 0.94253,
+        "params": {
+          "alpha": 0.4,
+          "thr_on": 0.825,
+          "thr_off": 0.725
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 0.98,
+        "inner_val_pure_adl_ep_per_hr": 5.57
+      },
+      "fold_5": {
+        "T": 0.87591,
+        "params": {
+          "alpha": 0.4,
+          "thr_on": 0.75,
+          "thr_off": 0.65
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 0.98,
+        "inner_val_pure_adl_ep_per_hr": 5.19
+      }
+    },
+    "A3_cal_plus_temporal__ema_hyst__ev100": {
+      "fold_1": {
+        "T": 0.90013,
+        "params": {
+          "alpha": 0.4,
+          "thr_on": 0.45,
+          "thr_off": 0.35
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 1.0,
+        "inner_val_pure_adl_ep_per_hr": 19.55
+      },
+      "fold_2": {
+        "T": 0.97914,
+        "params": {
+          "alpha": 0.7,
+          "thr_on": 0.75,
+          "thr_off": 0.65
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 1.0,
+        "inner_val_pure_adl_ep_per_hr": 15.17
+      },
+      "fold_3": {
+        "T": 0.86529,
+        "params": {
+          "alpha": 0.4,
+          "thr_on": 0.375,
+          "thr_off": 0.175
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 1.0,
+        "inner_val_pure_adl_ep_per_hr": 47.02
+      },
+      "fold_4": {
+        "T": 0.94253,
+        "params": {
+          "alpha": 0.4,
+          "thr_on": 0.8,
+          "thr_off": 0.65
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 1.0,
+        "inner_val_pure_adl_ep_per_hr": 8.35
+      },
+      "fold_5": {
+        "T": 0.87591,
+        "params": {
+          "alpha": 0.4,
+          "thr_on": 0.6,
+          "thr_off": 0.5
+        },
+        "inner_val_constraint_met": true,
+        "inner_val_event_recall": 1.0,
+        "inner_val_pure_adl_ep_per_hr": 25.93
+      }
+    }
+  }
+}

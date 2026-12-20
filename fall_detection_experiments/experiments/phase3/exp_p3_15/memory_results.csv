@@ -1,0 +1,3 @@
+model,flash_model_kb,desktop_int8_tensor_sum_kb,esp32_flash_total_kb,esp32_peak_arena_kb
+L0_fold1,46.27,149.66,UNAVAILABLE_NO_FIRMWARE_SOURCE,UNAVAILABLE_NO_HARDWARE
+L2_fold1,46.27,149.66,UNAVAILABLE_NO_FIRMWARE_SOURCE,UNAVAILABLE_NO_HARDWARE

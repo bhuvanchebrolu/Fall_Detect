@@ -1,0 +1,448 @@
+{
+  "timestamp_utc": "2026-12-03T11:35:40.622102+00:00",
+  "elapsed_sec": 478.98,
+  "frozen_hashes_before": {
+    "checked": 63,
+    "mismatches": 0
+  },
+  "frozen_hashes_after": {
+    "checked": 63,
+    "mismatches": 0
+  },
+  "checkpoint_hashes": {
+    "fold_1": "60e504b69185b48d608ca79e5544e121f9a63ce823f2488383f9b36a707e46d9",
+    "fold_2": "6cb4962282b1c68e144e8efe57be65e38c7fa342c3323c65d2d08af22dd964c9",
+    "fold_3": "e31648d509792adfb5b1b812d676e28b636080a31a6cbbaacc1983d16f46723a",
+    "fold_4": "d516d8e147ab9c5fd8e0a1d623affb54900bf29ab73ff2dba97472ff91384c16",
+    "fold_5": "96d83962d1b5800d35967e9e097af5e80548959621d8ec5c4545f446c8d8b3c4"
+  },
+  "selected_parameters_hash": "e3b16f420fa1930e5047025171cfbc79af621b457f925538270e58d10a9eae7e",
+  "n_trials": 4505,
+  "n_windows_50hz": 107980,
+  "n_subjects": {
+    "total": 38,
+    "young": 23,
+    "elder_total": 15,
+    "elder_with_falls": 1,
+    "elder_adl_only": 14
+  },
+  "detection_latency": "UNAVAILABLE",
+  "five_fold_summary": {
+    "clip4g_ablation__historical_ref_0.45": {
+      "fall_recall_overall": {
+        "mean": 0.9764,
+        "sd": 0.0099
+      },
+      "fall_recall_young": {
+        "mean": 0.9782,
+        "sd": 0.0106
+      },
+      "fall_recall_elder_se06": {
+        "mean": 0.936,
+        "sd": 0.0256
+      },
+      "adl_specificity_overall": {
+        "mean": 0.6302,
+        "sd": 0.0252
+      },
+      "adl_specificity_young": {
+        "mean": 0.6107,
+        "sd": 0.0269
+      },
+      "adl_specificity_elder": {
+        "mean": 0.6695,
+        "sd": 0.0397
+      },
+      "adl_trial_fp_per_hr_overall": {
+        "mean": 68.868,
+        "sd": 4.6982
+      },
+      "adl_episode_fa_per_hr_overall": {
+        "mean": 108.65,
+        "sd": 12.8665
+      },
+      "adl_episode_fa_per_hr_young": {
+        "mean": 124.582,
+        "sd": 17.3285
+      },
+      "adl_episode_fa_per_hr_elder": {
+        "mean": 78.62,
+        "sd": 10.2932
+      },
+      "trial_roc_auc_overall": {
+        "mean": 0.9323,
+        "sd": 0.0054
+      },
+      "trial_pr_auc_overall": {
+        "mean": 0.8654,
+        "sd": 0.0371
+      }
+    },
+    "clip4g_ablation__val_ev100": {
+      "fall_recall_overall": {
+        "mean": 0.8773,
+        "sd": 0.0384
+      },
+      "fall_recall_young": {
+        "mean": 0.8869,
+        "sd": 0.0378
+      },
+      "fall_recall_elder_se06": {
+        "mean": 0.656,
+        "sd": 0.0808
+      },
+      "adl_specificity_overall": {
+        "mean": 0.8504,
+        "sd": 0.0579
+      },
+      "adl_specificity_young": {
+        "mean": 0.8216,
+        "sd": 0.052
+      },
+      "adl_specificity_elder": {
+        "mean": 0.9083,
+        "sd": 0.0759
+      },
+      "adl_trial_fp_per_hr_overall": {
+        "mean": 27.864,
+        "sd": 10.7781
+      },
+      "adl_episode_fa_per_hr_overall": {
+        "mean": 40.882,
+        "sd": 13.8329
+      },
+      "adl_episode_fa_per_hr_young": {
+        "mean": 52.824,
+        "sd": 15.6194
+      },
+      "adl_episode_fa_per_hr_elder": {
+        "mean": 18.374,
+        "sd": 14.1357
+      },
+      "trial_roc_auc_overall": {
+        "mean": 0.9323,
+        "sd": 0.0054
+      },
+      "trial_pr_auc_overall": {
+        "mean": 0.8654,
+        "sd": 0.0371
+      }
+    },
+    "clip4g_ablation__val_f1_max": {
+      "fall_recall_overall": {
+        "mean": 0.9601,
+        "sd": 0.0166
+      },
+      "fall_recall_young": {
+        "mean": 0.9639,
+        "sd": 0.0161
+      },
+      "fall_recall_elder_se06": {
+        "mean": 0.872,
+        "sd": 0.0495
+      },
+      "adl_specificity_overall": {
+        "mean": 0.7054,
+        "sd": 0.0649
+      },
+      "adl_specificity_young": {
+        "mean": 0.6785,
+        "sd": 0.0544
+      },
+      "adl_specificity_elder": {
+        "mean": 0.7597,
+        "sd": 0.0957
+      },
+      "adl_trial_fp_per_hr_overall": {
+        "mean": 54.862,
+        "sd": 12.0867
+      },
+      "adl_episode_fa_per_hr_overall": {
+        "mean": 85.422,
+        "sd": 20.3675
+      },
+      "adl_episode_fa_per_hr_young": {
+        "mean": 101.606,
+        "sd": 23.424
+      },
+      "adl_episode_fa_per_hr_elder": {
+        "mean": 54.928,
+        "sd": 19.4775
+      },
+      "trial_roc_auc_overall": {
+        "mean": 0.9323,
+        "sd": 0.0054
+      },
+      "trial_pr_auc_overall": {
+        "mean": 0.8654,
+        "sd": 0.0371
+      }
+    },
+    "native__historical_ref_0.45": {
+      "fall_recall_overall": {
+        "mean": 0.9765,
+        "sd": 0.01
+      },
+      "fall_recall_young": {
+        "mean": 0.9782,
+        "sd": 0.0106
+      },
+      "fall_recall_elder_se06": {
+        "mean": 0.9387,
+        "sd": 0.0307
+      },
+      "adl_specificity_overall": {
+        "mean": 0.6301,
+        "sd": 0.0253
+      },
+      "adl_specificity_young": {
+        "mean": 0.6107,
+        "sd": 0.0269
+      },
+      "adl_specificity_elder": {
+        "mean": 0.6693,
+        "sd": 0.0397
+      },
+      "adl_trial_fp_per_hr_overall": {
+        "mean": 68.882,
+        "sd": 4.709
+      },
+      "adl_episode_fa_per_hr_overall": {
+        "mean": 108.648,
+        "sd": 12.8476
+      },
+      "adl_episode_fa_per_hr_young": {
+        "mean": 124.562,
+        "sd": 17.2974
+      },
+      "adl_episode_fa_per_hr_elder": {
+        "mean": 78.658,
+        "sd": 10.2723
+      },
+      "trial_roc_auc_overall": {
+        "mean": 0.9324,
+        "sd": 0.0055
+      },
+      "trial_pr_auc_overall": {
+        "mean": 0.8656,
+        "sd": 0.037
+      }
+    },
+    "native__val_ev100": {
+      "fall_recall_overall": {
+        "mean": 0.8775,
+        "sd": 0.0385
+      },
+      "fall_recall_young": {
+        "mean": 0.8872,
+        "sd": 0.0379
+      },
+      "fall_recall_elder_se06": {
+        "mean": 0.656,
+        "sd": 0.0808
+      },
+      "adl_specificity_overall": {
+        "mean": 0.8503,
+        "sd": 0.0578
+      },
+      "adl_specificity_young": {
+        "mean": 0.8215,
+        "sd": 0.052
+      },
+      "adl_specificity_elder": {
+        "mean": 0.9083,
+        "sd": 0.0759
+      },
+      "adl_trial_fp_per_hr_overall": {
+        "mean": 27.878,
+        "sd": 10.7714
+      },
+      "adl_episode_fa_per_hr_overall": {
+        "mean": 40.908,
+        "sd": 13.8542
+      },
+      "adl_episode_fa_per_hr_young": {
+        "mean": 52.868,
+        "sd": 15.665
+      },
+      "adl_episode_fa_per_hr_elder": {
+        "mean": 18.374,
+        "sd": 14.1357
+      },
+      "trial_roc_auc_overall": {
+        "mean": 0.9324,
+        "sd": 0.0055
+      },
+      "trial_pr_auc_overall": {
+        "mean": 0.8656,
+        "sd": 0.037
+      }
+    },
+    "native__val_f1_max": {
+      "fall_recall_overall": {
+        "mean": 0.9601,
+        "sd": 0.0166
+      },
+      "fall_recall_young": {
+        "mean": 0.9639,
+        "sd": 0.0161
+      },
+      "fall_recall_elder_se06": {
+        "mean": 0.872,
+        "sd": 0.0495
+      },
+      "adl_specificity_overall": {
+        "mean": 0.7054,
+        "sd": 0.0649
+      },
+      "adl_specificity_young": {
+        "mean": 0.6785,
+        "sd": 0.0544
+      },
+      "adl_specificity_elder": {
+        "mean": 0.7597,
+        "sd": 0.0957
+      },
+      "adl_trial_fp_per_hr_overall": {
+        "mean": 54.862,
+        "sd": 12.0867
+      },
+      "adl_episode_fa_per_hr_overall": {
+        "mean": 85.434,
+        "sd": 20.3513
+      },
+      "adl_episode_fa_per_hr_young": {
+        "mean": 101.628,
+        "sd": 23.3996
+      },
+      "adl_episode_fa_per_hr_elder": {
+        "mean": 54.928,
+        "sd": 19.4775
+      },
+      "trial_roc_auc_overall": {
+        "mean": 0.9324,
+        "sd": 0.0055
+      },
+      "trial_pr_auc_overall": {
+        "mean": 0.8656,
+        "sd": 0.037
+      }
+    }
+  },
+  "subject_bootstrap_primary_native_ev100": {
+    "B": 2000,
+    "seed": 42,
+    "overall_stratified": {
+      "fall_recall_ci95": [
+        0.8403575710052391,
+        0.9109842491305192
+      ],
+      "adl_specificity_ci95": [
+        0.8280887367143729,
+        0.8678362215608161
+      ],
+      "adl_episode_fa_per_hr_ci95": [
+        35.7493442722063,
+        46.96144932766148
+      ],
+      "adl_trial_fp_per_hr_ci95": [
+        24.55833737111386,
+        32.047857211463864
+      ]
+    },
+    "young_23_subjects": {
+      "adl_specificity_ci95": [
+        0.7932283902127949,
+        0.8456381215469613
+      ],
+      "adl_episode_fa_per_hr_ci95": [
+        45.732393436146644,
+        61.43825667092193
+      ],
+      "adl_trial_fp_per_hr_ci95": [
+        29.430438750754597,
+        39.390824267615315
+      ],
+      "fall_recall_ci95": [
+        0.8563625798954095,
+        0.9150149284614801
+      ]
+    },
+    "elder_15_subjects_adl_only": {
+      "adl_specificity_ci95": [
+        0.88398118224611,
+        0.9313476833519478
+      ],
+      "adl_episode_fa_per_hr_ci95": [
+        12.944612433623005,
+        24.277104208318594
+      ],
+      "adl_trial_fp_per_hr_ci95": [
+        11.993820471289657,
+        20.98724149289698
+      ]
+    },
+    "elder_se06_single_subject_fall_wilson_ci95": [
+      0.5405474609420188,
+      0.7511772273632541
+    ]
+  },
+  "subject_bootstrap_secondary_native_f1": {
+    "B": 2000,
+    "seed": 42,
+    "overall_stratified": {
+      "fall_recall_ci95": [
+        0.9438324585540815,
+        0.9742043530892889
+      ],
+      "adl_specificity_ci95": [
+        0.6821208489349146,
+        0.7249820375829034
+      ],
+      "adl_episode_fa_per_hr_ci95": [
+        78.8624296891892,
+        93.03657666592277
+      ],
+      "adl_trial_fp_per_hr_ci95": [
+        50.91538927291515,
+        59.2717384611132
+      ]
+    },
+    "young_23_subjects": {
+      "adl_specificity_ci95": [
+        0.6494154845606676,
+        0.7038285034202256
+      ],
+      "adl_episode_fa_per_hr_ci95": [
+        93.2521750803559,
+        111.27741216870976
+      ],
+      "adl_trial_fp_per_hr_ci95": [
+        56.50815301608587,
+        66.79022421933841
+      ],
+      "fall_recall_ci95": [
+        0.9494478084231243,
+        0.9762318840579711
+      ]
+    },
+    "elder_15_subjects_adl_only": {
+      "adl_specificity_ci95": [
+        0.7266807119898442,
+        0.7918405874935786
+      ],
+      "adl_episode_fa_per_hr_ci95": [
+        45.85568478477838,
+        65.14873906028504
+      ],
+      "adl_trial_fp_per_hr_ci95": [
+        36.286120823233446,
+        49.45006082040624
+      ]
+    },
+    "elder_se06_single_subject_fall_wilson_ci95": [
+      0.7716683625530486,
+      0.9259341529595605
+    ]
+  }
+}

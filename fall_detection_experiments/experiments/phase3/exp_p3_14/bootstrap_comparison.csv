@@ -1,0 +1,4 @@
+metric,mean,ci95_lo,ci95_hi,p_l2_better
+d_fall_recall_overall,-0.0778,-0.0897,-0.0657,0.0
+d_adl_specificity_overall,0.0638,0.0572,0.0713,1.0
+d_adl_episode_fa_hr_overall,-15.44,-17.36,-13.76,1.0

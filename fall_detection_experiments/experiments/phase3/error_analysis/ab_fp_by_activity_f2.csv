@@ -1,0 +1,12 @@
+activity,FP_shared,FP_corrected_by_C2,FP_new_in_C2,A_FP_total,C2_FP_total,net_change,name
+D01,7,5,28,12,35,23,Walking
+D02,12,17,6,29,18,-11,Jogging
+D03,4,13,17,17,21,4,Walking up/downstairs
+D04,13,7,21,20,34,14,"Sit on chair, wait, get up"
+D05,32,21,27,53,59,6,"Sit, attempt to get up, collapse into chair"
+D06,11,13,2,24,13,-11,"Crouch, tie shoes, get up"
+D07,33,24,14,57,47,-10,Stumble while walking
+D08,39,35,10,74,49,-25,Gentle jump (reach high object)
+D09,35,46,16,81,51,-30,Hit table with hand
+D10,14,18,2,32,16,-16,Clapping hands
+D11,10,12,6,22,16,-6,Open/close door

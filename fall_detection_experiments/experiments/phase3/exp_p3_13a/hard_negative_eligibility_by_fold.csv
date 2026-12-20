@@ -1,0 +1,6 @@
+fold,inner_train_subjects,inner_val_subjects,outer_test_subjects,inner_train_recordings,inner_train_adl_windows,inner_train_fall_windows,eligible_D05_D07_D08_D09_windows,eligible_other_high_impact_adl_windows_ge15ms2,inner_train_low_energy_fall_windows_lt20ms2,precomputed_inner_train_preds_available,mining_mode_required
+1,17,3,5,596,8582,1287,1051,3818,261,False,in_fold_inner_train_only_or_nested_oof
+2,15,4,6,647,8751,1593,1195,4035,319,False,in_fold_inner_train_only_or_nested_oof
+3,17,4,4,632,8798,1432,1101,4056,278,False,in_fold_inner_train_only_or_nested_oof
+4,16,4,5,623,8698,1444,1078,4103,278,False,in_fold_inner_train_only_or_nested_oof
+5,15,5,5,611,8599,1440,1059,4105,288,False,in_fold_inner_train_only_or_nested_oof

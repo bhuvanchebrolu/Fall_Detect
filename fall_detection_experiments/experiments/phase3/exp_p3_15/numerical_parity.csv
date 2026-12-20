@@ -1,0 +1,3 @@
+model,comparison,n_windows,threshold,mae,max_abs_err,class_disagreements,esp32_vs_desktop_int8_mae
+L0_fold1,desktop_f32_vs_desktop_int8_NOT_ESP32,50,0.9,0.2238,0.85086,19,UNAVAILABLE_NO_HARDWARE
+L2_fold1,desktop_f32_vs_desktop_int8_NOT_ESP32,50,0.95,0.22365,0.79921,19,UNAVAILABLE_NO_HARDWARE

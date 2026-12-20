@@ -1,0 +1,9 @@
+metric,l0_mean,l0_sd,l2_mean,l2_sd,diff_l2_minus_l0_mean,diff_sd
+fall_recall_overall,0.8775,0.0385,0.7997,0.058,-0.0779,0.0679
+adl_specificity_overall,0.8503,0.0578,0.9139,0.0111,0.0636,0.0552
+adl_episode_fa_hr_overall,40.908,13.8542,25.498,3.979,-15.41,16.8589
+adl_episode_fa_hr_young,52.868,15.665,35.848,6.9039,-17.02,20.9804
+adl_episode_fa_hr_elder,18.374,14.1357,5.994,2.2376,-12.38,11.9327
+fall_recall_elder_se06_n1,0.656,0.0808,0.5253,0.0992,-0.1307,0.0881
+trial_roc_auc_overall,0.9325,0.0054,0.9339,0.0094,0.0014,0.0099
+trial_pr_auc_overall,0.8666,0.0341,0.8649,0.0375,-0.0017,0.0234

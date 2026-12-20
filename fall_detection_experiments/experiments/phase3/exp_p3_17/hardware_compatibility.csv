@@ -1,0 +1,10 @@
+component,status,measured_or_estimated,details
+mcu_target,CONFIRMED_TARGET,Spec,"ESP32-S3 (dual-core Xtensa LX7, 512 KB SRAM, ESP-NN SIMD)"
+firmware_source_code,MISSING_BLOCKER,Verified,"watch_firmware_latest_v2 contains only 4 precompiled .bin files; 0 source files"
+hardware_device_access,UNAVAILABLE_BLOCKER,Verified,"No connected ESP32-S3 board or flashing toolchain verified"
+imu_sensor_driver_config,UNKNOWN,Unavailable,"Cannot verify IMU part, I2C/SPI rate, or 50 Hz ODR without firmware source"
+tflite_micro_op_compat,COMPATIBLE,Verified,"All 13 graph ops (ADD, AVERAGE_POOL_2D, CONCATENATION, CONV_2D, EXPAND_DIMS, FULLY_CONNECTED, LOGISTIC, MAX_POOL_2D, MUL, PACK, RESHAPE, SHAPE, STRIDED_SLICE) are standard esp-tflite-micro INT8 ops"
+model_flash_footprint,COMPATIBLE,Measured,"47,384 bytes (46.27 KB) per INT8 model (L0 and L2 identical)"
+existing_firmware_bin_size,OBSERVED,Measured,"firmware.bin = 1,214,864 bytes (1.16 MB)"
+tensor_arena_ram,ESTIMATE_ONLY,Estimated,"Estimated ~45-65 KB static arena for 128x64 INT8 Inception activations; exact measurement requires ESP32-S3 hardware"
+inference_budget_50hz,SPECIFIED,Derived,"Stride 32 @ 50 Hz = 640 ms budget per inference"

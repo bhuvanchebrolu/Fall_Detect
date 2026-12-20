@@ -1,0 +1,12 @@
+# Large datasets, caches, environments, and local tooling (never commit)
+data/
+environments/
+tools/
+packages/
+temp/
+logs/
+config/
+__pycache__/
+*.pyc
+**/_cache/
+*.zip

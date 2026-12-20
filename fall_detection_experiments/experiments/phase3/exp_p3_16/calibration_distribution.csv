@@ -1,0 +1,6 @@
+fold,old_prefix200_falls,old_prefix200_adls,new_cal_total,new_cal_falls,new_cal_adls,n_fall_types_covered,n_adl_types_covered,peak_A_min,peak_A_median,peak_A_max
+1,0,200,500,250,250,8,19,9.79,22.95,67.09
+2,0,200,500,250,250,8,19,9.79,22.98,66.75
+3,0,200,500,250,250,8,19,9.79,24.33,66.52
+4,0,200,500,250,250,8,19,9.79,23.73,67.09
+5,0,200,500,250,250,8,19,9.79,24.02,67.09

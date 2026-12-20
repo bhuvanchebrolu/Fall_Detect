@@ -1,0 +1,81 @@
+{
+  "experiment_name": "phase2b_strategy_a",
+  "strategy_id": "strategy_a",
+  "description": "Sanitized original raw-timestamp 50 Hz linear interpolation baseline",
+  "dataset": {
+    "dataset_root": "data/weda-dataset/dataset",
+    "freq_hz": 50,
+    "strict_standard_accel_only": true,
+    "exclude_vertical_accel": true,
+    "require_exact_gyro_pair": true
+  },
+  "preprocessing": {
+    "sort_timestamps": true,
+    "deduplicate_timestamps": "mean",
+    "burst_dejitter": false,
+    "burst_gap_threshold_sec": null,
+    "long_gap_threshold_sec": 0.300,
+    "interpolation_method": "linear",
+    "target_freq_hz": 50.0,
+    "window_samples": 128,
+    "stride_samples": 32,
+    "overlap_label_threshold": 0.30,
+    "channels": [
+      "accel_x_list",
+      "accel_y_list",
+      "accel_z_list",
+      "gyro_x_list",
+      "gyro_y_list",
+      "gyro_z_list",
+      "A",
+      "G"
+    ],
+    "clip_std": 6.0,
+    "normalization_scope": "inner_train_augmented_only"
+  },
+  "augmentation": {
+    "applied_to": "inner_train_only",
+    "n_aug_per_window": 3,
+    "time_warp_prob": 0.5,
+    "time_warp_max_rate": 0.15,
+    "random_3d_rotation": true,
+    "scale_err_std": 0.015,
+    "acc_bias_range": 0.15,
+    "acc_noise_sigma": 0.04,
+    "gyr_noise_sigma": 0.004,
+    "dataset_quant": 0.1
+  },
+  "model_architecture": {
+    "name": "original_1d_cnn_light",
+    "input_shape": [128, 8],
+    "conv_filters": [32, 64, 64],
+    "conv_kernels": [7, 5, 3],
+    "dropout_rates": [0.2, 0.3, 0.3, 0.4],
+    "dense_units": 64,
+    "expected_total_params": 29185
+  },
+  "training": {
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "loss": "binary_crossentropy",
+    "batch_size": 64,
+    "max_epochs": 40,
+    "early_stopping_monitor": "val_loss",
+    "early_stopping_patience": 8,
+    "restore_best_weights": true,
+    "class_weight": "inverse_frequency_inner_train_only"
+  },
+  "validation": {
+    "outer_splitter": "StratifiedGroupKFold(n_splits=5, shuffle=True, random_state=42)",
+    "inner_splitter": "StratifiedGroupKFold(n_splits=5, shuffle=True, random_state=142+fold)",
+    "threshold_grid": [0.05, 0.95, 0.05],
+    "primary_threshold_criterion": "val_f1_max",
+    "secondary_threshold_criterion": "val_f2_max",
+    "historical_reference_threshold": 0.45
+  },
+  "reproducibility": {
+    "seed": 42,
+    "tf_op_determinism": true
+  },
+  "output_dir": "fall_detection_experiments/experiments/phase2b/strategy_a"
+}

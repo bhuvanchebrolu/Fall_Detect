@@ -1,0 +1,81 @@
+{
+  "timestamp_utc": "2026-12-03T10:32:21.086980+00:00",
+  "frozen_artifacts_verified": 63,
+  "selected_parameters": {
+    "fold_1": {
+      "thresholds": {
+        "val_f1_max": 0.4,
+        "val_f2_max": 0.2,
+        "historical_ref_0.45": 0.45,
+        "val_ev100": 0.9
+      },
+      "val_ev100_constraint_met": true,
+      "fold_fingerprint": "cf0b1913a1929267e7f0dc35",
+      "best_epoch": 16,
+      "model_params": 24929,
+      "int8_tflite_kb": 46.27,
+      "inference_ms_batch1": 57.875,
+      "inference_ms_batch256": 0.2036
+    },
+    "fold_2": {
+      "thresholds": {
+        "val_f1_max": 0.7,
+        "val_f2_max": 0.35,
+        "historical_ref_0.45": 0.45,
+        "val_ev100": 0.75
+      },
+      "val_ev100_constraint_met": true,
+      "fold_fingerprint": "2152938eafd0ea0a27953200",
+      "best_epoch": 26,
+      "model_params": 24929,
+      "int8_tflite_kb": null,
+      "inference_ms_batch1": 53.527,
+      "inference_ms_batch256": 0.2011
+    },
+    "fold_3": {
+      "thresholds": {
+        "val_f1_max": 0.5,
+        "val_f2_max": 0.45,
+        "historical_ref_0.45": 0.45,
+        "val_ev100": 0.7
+      },
+      "val_ev100_constraint_met": true,
+      "fold_fingerprint": "1e25e2d2407e985989541870",
+      "best_epoch": 25,
+      "model_params": 24929,
+      "int8_tflite_kb": null,
+      "inference_ms_batch1": 53.559,
+      "inference_ms_batch256": 0.1974
+    },
+    "fold_4": {
+      "thresholds": {
+        "val_f1_max": 0.65,
+        "val_f2_max": 0.25,
+        "historical_ref_0.45": 0.45,
+        "val_ev100": 0.95
+      },
+      "val_ev100_constraint_met": true,
+      "fold_fingerprint": "5b46ce387b778a4f94a246b9",
+      "best_epoch": 30,
+      "model_params": 24929,
+      "int8_tflite_kb": null,
+      "inference_ms_batch1": 54.66,
+      "inference_ms_batch256": 0.1844
+    },
+    "fold_5": {
+      "thresholds": {
+        "val_f1_max": 0.65,
+        "val_f2_max": 0.3,
+        "historical_ref_0.45": 0.45,
+        "val_ev100": 0.925
+      },
+      "val_ev100_constraint_met": true,
+      "fold_fingerprint": "3664e7326bf2ca4e5bc0d7be",
+      "best_epoch": 18,
+      "model_params": 24929,
+      "int8_tflite_kb": null,
+      "inference_ms_batch1": 51.443,
+      "inference_ms_batch256": 0.1805
+    }
+  }
+}

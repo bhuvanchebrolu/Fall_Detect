@@ -1,0 +1,32 @@
+{
+ "adl_recordings": 619,
+ "adl_recs_with_any_fp_c2_f1": 100,
+ "adl_recs_with_any_fp_c2_f2": 175,
+ "c2_f1_pure_adl_fp_windows": 192,
+ "c2_f1_top4_activity_share_pct": 60.416666666666664,
+ "c2_f1_top4_activities": [
+  "D08",
+  "D05",
+  "D07",
+  "D09"
+ ],
+ "c2_f1_young_fp_share_pct": 86.97916666666667,
+ "c2_f1_young_ep_per_hr": 62.23616424060877,
+ "c2_f1_elder_ep_per_hr": 33.79607355339896,
+ "adl_hours_young": 1.7674611111111114,
+ "adl_hours_elder": 0.47342777777777784,
+ "c2_f2_pure_adl_fp_windows": 359,
+ "c2_f2_top4_activity_share_pct": 57.381615598885794,
+ "c2_f2_top4_activities": [
+  "D05",
+  "D09",
+  "D08",
+  "D07"
+ ],
+ "c2_f2_young_fp_share_pct": 83.008356545961,
+ "c2_f2_young_ep_per_hr": 105.23569589775666,
+ "c2_f2_elder_ep_per_hr": 84.49018388349741,
+ "n_weak_trials_c2_f1(<0.6 window recall)": 30,
+ "n_strong_trials_c2_f1(>=0.9)": 128,
+ "label_mismatch_windows_A_vs_C2": 0
+}

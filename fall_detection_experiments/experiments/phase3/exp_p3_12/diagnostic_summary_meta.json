@@ -1,0 +1,17 @@
+{
+  "timestamp_utc": "2026-12-03T12:00:33.948147+00:00",
+  "elapsed_sec": 718.58,
+  "pre_hashes": {
+    "frozen_checked": 63,
+    "mismatches": 0,
+    "p11c_pred_sha256": "f77be8b158fa61adf4e9d47bc52ba102ef8976a6e1bf0357f359594d0e73a92c"
+  },
+  "post_hashes": {
+    "frozen_checked": 63,
+    "mismatches": 0,
+    "p11c_pred_sha256": "f77be8b158fa61adf4e9d47bc52ba102ef8976a6e1bf0357f359594d0e73a92c"
+  },
+  "grav_angle_weda_vs_sisfall_adl_deg": 60.92,
+  "sisfall_200hz_gt25hz_energy_frac_fall": 0.03573,
+  "sisfall_200hz_gt25hz_energy_frac_adl": 0.03619
+}

@@ -1,0 +1,320 @@
+{
+  "schema_version": "1.0.0",
+  "audit_metadata": {
+    "source_notebook": "notebookee6a96e8db (2).ipynb",
+    "source_notebook_sha256": "BC61EE69B3B2EF0489D164996FCAA2C6DFE6728FBCCF7B07C3434E1ABF7EBCED",
+    "backup_notebook": "fall_detection_experiments/baseline/original_notebook_backup.ipynb",
+    "working_notebook": "fall_detection_experiments/experiments/cnn_improvements/working_fall_detection_cnn.ipynb",
+    "model_header_inspected": "model_data (3) (1).h",
+    "model_header_sha256": "A0FED45086D8F70331B2C8CD7B702FB0A62222E6650A958EA862BBACDDBB8264",
+    "execution_environment_recorded_in_notebook": {
+      "platform": "Kaggle",
+      "accelerator": "nvidiaTeslaT4 (2x Tesla T4 detected in stderr)",
+      "python_version": "3.12.12",
+      "tensorflow_version": "2.19.0",
+      "gpu_available": true,
+      "scikit_learn_version": "unavailable_in_notebook_outputs"
+    },
+    "local_audit_environment": {
+      "python_version": "3.13.4",
+      "scikit_learn_version": "1.7.2",
+      "stratified_group_kfold_available": true,
+      "tensorflow_installed": false,
+      "local_weda_dataset_present": false,
+      "local_firmware_cpp_source_present": false
+    }
+  },
+  "reproducibility": {
+    "seed": 42,
+    "numpy_legacy_seed_set": true,
+    "numpy_generator_seed": 42,
+    "tensorflow_random_seed_set": true,
+    "cv_fold_rng_seed_formula": "SEED + fold (folds 1..5 -> seeds 43..47)",
+    "final_train_aug_rng_seed": 42,
+    "representative_dataset_rng_seed": 0,
+    "quantized_parity_eval_rng_seed": 1,
+    "python_stdlib_random_seed": "not_set_in_notebook",
+    "pythonhashseed_env_var": "not_set_in_notebook",
+    "tf_op_determinism_enabled": false,
+    "per_fold_tf_seed_reset": false
+  },
+  "dataset": {
+    "name": "WEDA",
+    "base_50hz_path": "/kaggle/input/datasets/keyasofficial/weda-dataset/dataset/50Hz",
+    "timestamps_path": "/kaggle/input/datasets/keyasofficial/weda-dataset/dataset/fall_timestamps.csv",
+    "sampling_frequency_hz": 50,
+    "activity_folders": [
+      "D01", "D02", "D03", "D04", "D05", "D06", "D07", "D08", "D09", "D10", "D11",
+      "F01", "F02", "F03", "F04", "F05", "F06", "F07", "F08"
+    ],
+    "recorded_counts_from_notebook_outputs": {
+      "parsed_fall_timestamp_entries": 350,
+      "total_windows": 15772,
+      "fall_windows_label_1": 2239,
+      "adl_or_non_fall_windows_label_0": 13533,
+      "fall_window_ratio": 0.14196043621607913,
+      "pure_adl_folder_windows_D01_to_D11": 10472,
+      "fall_folder_non_fall_windows_F01_to_F08": 3061,
+      "skipped_trials": 0,
+      "fall_trials_without_timestamps": 0,
+      "unique_subjects_count": 25,
+      "unique_subject_ids": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31],
+      "per_subject_window_and_fall_counts": "unavailable_in_notebook_outputs",
+      "per_fold_test_subject_ids": "unavailable_in_notebook_outputs"
+    }
+  },
+  "preprocessing_and_windowing": {
+    "resampling_method": "linear_interpolation_np_interp",
+    "resampling_grid": "np.arange(max(ta[0], tg[0]), min(ta[-1], tg[-1]), 1.0 / 50)",
+    "min_trial_duration_seconds": 2.56,
+    "window_size_samples": 128,
+    "window_duration_seconds": 2.56,
+    "window_stride_samples": 32,
+    "window_stride_seconds": 0.64,
+    "window_overlap_fraction": 0.75,
+    "num_channels": 8,
+    "channel_order": [
+      "accel_x_list",
+      "accel_y_list",
+      "accel_z_list",
+      "gyro_x_list",
+      "gyro_y_list",
+      "gyro_z_list",
+      "A",
+      "G"
+    ],
+    "magnitude_features": {
+      "A": "sqrt(accel_x^2 + accel_y^2 + accel_z^2)",
+      "G": "sqrt(gyro_x^2 + gyro_y^2 + gyro_z^2)"
+    },
+    "labeling": {
+      "label_mapping": {
+        "0": "ADL / Non-Fall",
+        "1": "Fall"
+      },
+      "overlap_threshold": 0.30,
+      "fall_folder_rule": "folder.upper().startswith('F') and overlap / (t1 - t0) >= 0.30",
+      "missing_timestamp_fallback": "whole_trial_label_1_if_fall_folder"
+    },
+    "subject_id_extraction": {
+      "rule": "int(base.split('_')[0].replace('U', ''))",
+      "parse_error_fallback": 0
+    },
+    "normalization": {
+      "method": "per_channel_z_score",
+      "axes_reduced": [0, 1],
+      "zero_std_floor": 1e-6,
+      "computed_on_cv": "augmented_training_fold_Xtr",
+      "computed_on_final_model": "full_augmented_dataset_Xa_before_validation_split",
+      "clip_value_cv": "not_applied_in_cv_loop",
+      "clip_value_final_model": 6.0,
+      "recorded_fraction_clipped_final_model": 0.002036,
+      "exported_mean_4dp": [-0.9891, -0.8797, 0.7097, 0.0021, 0.0008, -0.0032, 10.3547, 1.4860],
+      "exported_std_4dp": [6.7618, 6.5149, 6.5022, 1.3933, 1.2733, 1.3071, 4.3507, 1.7479],
+      "exported_mean_full_precision": "unavailable_in_workspace_deploy_params_json_absent",
+      "exported_std_full_precision": "unavailable_in_workspace_deploy_params_json_absent"
+    }
+  },
+  "data_augmentation": {
+    "applied_in_cv": "training_fold_only",
+    "applied_in_final_training": "full_dataset_before_validation_split",
+    "n_aug_per_window": 3,
+    "total_dataset_multiplier": 4,
+    "operations_in_order": [
+      {
+        "name": "time_warp",
+        "probability": 0.5,
+        "max_rate": 0.15,
+        "rate_distribution": "uniform(0.85, 1.15)",
+        "anchor": "index_0_clipped_to_[0, 127]"
+      },
+      {
+        "name": "random_3d_rotation",
+        "probability": 1.0,
+        "distribution": "SO(3)_via_QR_of_standard_normal_3x3",
+        "shared_matrix_for_accel_and_gyro": true
+      },
+      {
+        "name": "per_sensor_scale_error",
+        "probability": 1.0,
+        "scale_err_std": 0.015,
+        "distribution": "1.0 + normal(0, 0.015) independent scalar for accel and gyro"
+      },
+      {
+        "name": "residual_accel_bias",
+        "probability": 1.0,
+        "acc_bias_range": 0.15,
+        "distribution": "uniform(-0.15, 0.15) per accel axis (m/s^2)",
+        "gyro_bias_applied": false
+      },
+      {
+        "name": "sensor_gaussian_noise",
+        "probability": 1.0,
+        "acc_noise_sigma": 0.04,
+        "gyr_noise_sigma": 0.004,
+        "commented_sensor_reference": "MPU9250"
+      },
+      {
+        "name": "dataset_quantization_jitter",
+        "probability": 1.0,
+        "dataset_quant": 0.1,
+        "distribution": "uniform(-0.05, 0.05) per accel sample (m/s^2)"
+      },
+      {
+        "name": "recompute_magnitudes",
+        "channels": ["A", "G"]
+      }
+    ]
+  },
+  "model_architecture": {
+    "name": "1D_CNN_light",
+    "builder_function": "build_cnn(input_shape=(128, 8), light=True)",
+    "input_shape": [128, 8],
+    "layers": [
+      {"type": "InputLayer", "output_shape": [null, 128, 8], "params": 0},
+      {"type": "Conv1D", "filters": 32, "kernel_size": 7, "strides": 1, "padding": "same", "use_bias": false, "output_shape": [null, 128, 32], "params": 1792},
+      {"type": "BatchNormalization", "output_shape": [null, 128, 32], "params": 128},
+      {"type": "Activation", "activation": "relu", "output_shape": [null, 128, 32], "params": 0},
+      {"type": "MaxPooling1D", "pool_size": 2, "output_shape": [null, 64, 32], "params": 0},
+      {"type": "Dropout", "rate": 0.2, "output_shape": [null, 64, 32], "params": 0},
+      {"type": "Conv1D", "filters": 64, "kernel_size": 5, "strides": 1, "padding": "same", "use_bias": false, "output_shape": [null, 64, 64], "params": 10240},
+      {"type": "BatchNormalization", "output_shape": [null, 64, 64], "params": 256},
+      {"type": "Activation", "activation": "relu", "output_shape": [null, 64, 64], "params": 0},
+      {"type": "MaxPooling1D", "pool_size": 2, "output_shape": [null, 32, 64], "params": 0},
+      {"type": "Dropout", "rate": 0.3, "output_shape": [null, 32, 64], "params": 0},
+      {"type": "Conv1D", "filters": 64, "kernel_size": 3, "strides": 1, "padding": "same", "use_bias": false, "output_shape": [null, 32, 64], "params": 12288},
+      {"type": "BatchNormalization", "output_shape": [null, 32, 64], "params": 256},
+      {"type": "Activation", "activation": "relu", "output_shape": [null, 32, 64], "params": 0},
+      {"type": "MaxPooling1D", "pool_size": 2, "output_shape": [null, 16, 64], "params": 0},
+      {"type": "Dropout", "rate": 0.3, "output_shape": [null, 16, 64], "params": 0},
+      {"type": "GlobalAveragePooling1D", "output_shape": [null, 64], "params": 0},
+      {"type": "Dense", "units": 64, "activation": "relu", "use_bias": true, "output_shape": [null, 64], "params": 4160},
+      {"type": "Dropout", "rate": 0.4, "output_shape": [null, 64], "params": 0},
+      {"type": "Dense", "units": 1, "activation": "sigmoid", "use_bias": true, "output_shape": [null, 1], "params": 65}
+    ],
+    "total_params": 29185,
+    "trainable_params": 28865,
+    "non_trainable_params": 320,
+    "unused_alternative_branch": "light=False -> filters=(64, 128, 256)"
+  },
+  "training": {
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "lr_schedule": "none",
+    "loss_function": "binary_crossentropy",
+    "compiled_metrics": ["accuracy"],
+    "class_weight_formula": {
+      "class_0": "len(y) / (2 * n_neg)",
+      "class_1": "len(y) / (2 * n_pos)"
+    },
+    "batch_size": 64,
+    "max_epochs": 40,
+    "early_stopping": {
+      "monitor": "val_loss",
+      "patience": 8,
+      "restore_best_weights": true
+    },
+    "final_model_validation_split": 0.1,
+    "final_model_recorded_best_epoch": 33,
+    "final_model_recorded_best_val_loss": 0.1976
+  },
+  "cross_validation": {
+    "splitter": "sklearn.model_selection.GroupKFold",
+    "n_splits": 5,
+    "group_column": "subject_id",
+    "validation_data_passed_to_fit": "outer_test_fold_(Xte_n, yte)",
+    "per_fold_evaluation_threshold": 0.5
+  },
+  "threshold_selection": {
+    "sweep_grid": "np.arange(0.05, 0.96, 0.05)",
+    "selection_data": "concatenated_oof_test_predictions",
+    "selection_criterion": "argmax(F2_score)",
+    "selected_threshold": 0.45
+  },
+  "quantization_and_deployment": {
+    "target_mcu": "ESP32-S3",
+    "converter_source": "tf.lite.TFLiteConverter.from_keras_model(final)",
+    "optimizations": ["tf.lite.Optimize.DEFAULT"],
+    "supported_ops": ["tf.lite.OpsSet.TFLITE_BUILTINS_INT8"],
+    "inference_input_type": "tf.int8",
+    "inference_output_type": "tf.int8",
+    "representative_dataset_samples": 500,
+    "representative_dataset_source": "random_sample_from_Xn_seed_0",
+    "input_tensor_shape": [1, 128, 8],
+    "output_tensor_shape": [1, 1],
+    "input_quantization": {
+      "scale_printed": 0.04705882,
+      "scale_exact_in_flatbuffer": 0.047058823529411764,
+      "zero_point": -1
+    },
+    "output_quantization": {
+      "scale": 0.00390625,
+      "zero_point": -128
+    },
+    "model_size_bytes": 44056,
+    "model_size_kb": 43.0234375,
+    "c_array_alignment": "alignas(16)",
+    "exported_files_in_notebook": ["model_data.h", "deploy_params.json"],
+    "quantized_parity_eval_samples": 300,
+    "quantized_parity_eval_source": "random_sample_from_Xn_seed_1",
+    "firmware_binary_verified_constants": {
+      "firmware_path": "watch_firmware_latest_v2/firmware.bin",
+      "exact_model_data_embedded": true,
+      "exact_mean_array_embedded": true,
+      "exact_std_array_embedded": true,
+      "clip_6_0_embedded": true,
+      "fall_threshold_0_45_embedded": true,
+      "in_scale_embedded": true,
+      "out_scale_embedded": true,
+      "tflm_library_detected": "Chirale_TensorFLowLite (CMSIS-NN kernels)",
+      "imu_driver_detected": "Direct QMI8658",
+      "tensor_arena_size_bytes": "unavailable_firmware_cpp_source_absent"
+    }
+  },
+  "historical_reference_metrics_not_reproduced": {
+    "status": "HISTORICAL_REFERENCE_ONLY_NOT_REPRODUCED_IN_TASK_1",
+    "previously_reported_summary": {
+      "recall_mean_plus_minus_std": "88.67% +- 2.89%",
+      "precision_mean_plus_minus_std": "76.58% +- 4.65%",
+      "f1_reported_range_note": "Previously reported as 0.8319-0.8427; actual notebook Cell 7 fold F1 range is 0.7742-0.8427 (mean 0.8210 +- 0.0273)",
+      "f2_at_threshold_0_45": 0.8588
+    },
+    "notebook_cell_7_cv_at_threshold_0_50": {
+      "mean_recall": 0.8867,
+      "std_recall_ddof1": 0.0289,
+      "mean_precision": 0.7658,
+      "std_precision_ddof1": 0.0465,
+      "mean_f1_computed_from_folds": 0.8210,
+      "std_f1_ddof1": 0.0273,
+      "mean_roc_auc": 0.9732,
+      "per_fold": [
+        {"fold": 1, "recall": 0.9268, "precision": 0.7547, "f1": 0.8319, "auc": 0.9751, "fp": 144, "fn": 35, "reconstructed_pos": 478},
+        {"fold": 2, "recall": 0.9028, "precision": 0.7520, "f1": 0.8205, "auc": 0.9841, "fp": 95, "fn": 31, "reconstructed_pos": 319},
+        {"fold": 3, "recall": 0.8608, "precision": 0.7034, "f1": 0.7742, "auc": 0.9665, "fp": 172, "fn": 66, "reconstructed_pos": 474},
+        {"fold": 4, "recall": 0.8846, "precision": 0.7917, "f1": 0.8356, "auc": 0.9717, "fp": 115, "fn": 57, "reconstructed_pos": 494},
+        {"fold": 5, "recall": 0.8586, "precision": 0.8272, "f1": 0.8427, "auc": 0.9686, "fp": 85, "fn": 67, "reconstructed_pos": 474}
+      ]
+    },
+    "notebook_cell_8_oof_at_threshold_0_45": {
+      "threshold": 0.45,
+      "recall": 0.8950,
+      "precision": 0.7392,
+      "f2": 0.8588,
+      "false_alarms_fp": 707,
+      "missed_falls_fn": 235
+    },
+    "notebook_cell_8_oof_at_threshold_0_50": {
+      "threshold": 0.50,
+      "recall": 0.8857,
+      "precision": 0.7645,
+      "f2": 0.8584,
+      "false_alarms_fp": 611,
+      "missed_falls_fn": 256
+    },
+    "notebook_cell_13_float_vs_int8_on_300_training_samples": {
+      "pearson_correlation": 0.9997,
+      "mean_abs_difference": 0.0037,
+      "label_agreement_at_0_45": 0.9967
+    }
+  }
+}

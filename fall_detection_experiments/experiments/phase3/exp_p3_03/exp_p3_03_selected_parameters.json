@@ -1,0 +1,257 @@
+{
+  "timestamp_utc": "2026-12-03T07:01:08.936361+00:00",
+  "frozen_artifacts_verified": 63,
+  "variants": {
+    "L1_overlap_weighted_bce": {
+      "loss": "binary_crossentropy",
+      "use_inv_freq": true,
+      "use_overlap_weight": true,
+      "pos_weight_fixed": null,
+      "focal_gamma": null,
+      "focal_alpha": null,
+      "desc": "BCE with inverse-frequency base weight multiplied by window overlap_frac on positive windows"
+    },
+    "L2_focal": {
+      "loss": "binary_focal_crossentropy",
+      "use_inv_freq": false,
+      "use_overlap_weight": false,
+      "pos_weight_fixed": null,
+      "focal_gamma": 2.0,
+      "focal_alpha": 0.75,
+      "desc": "BinaryFocalCrossentropy(apply_class_balancing=True, alpha=0.75, gamma=2.0), uniform sample weights"
+    },
+    "L3_overlap_weighted_focal": {
+      "loss": "binary_focal_crossentropy",
+      "use_inv_freq": false,
+      "use_overlap_weight": true,
+      "pos_weight_fixed": null,
+      "focal_gamma": 2.0,
+      "focal_alpha": 0.75,
+      "desc": "BinaryFocalCrossentropy(alpha=0.75, gamma=2.0) with positive sample_weight = overlap_frac"
+    },
+    "L4_mild_pos_weight_overlap": {
+      "loss": "binary_crossentropy",
+      "use_inv_freq": false,
+      "use_overlap_weight": true,
+      "pos_weight_fixed": 1.5,
+      "focal_gamma": null,
+      "focal_alpha": null,
+      "desc": "BCE with mild positive weight (1.5x * overlap_frac) vs 1.0x negative weight"
+    }
+  },
+  "selected_parameters": {
+    "L0_baseline": {
+      "fold_1": {
+        "thresholds": {
+          "val_f1_max": 0.6,
+          "val_f2_max": 0.45,
+          "val_ev100": 0.775
+        },
+        "fold_fingerprint": "bc6794697d26a81e0d47a128"
+      },
+      "fold_2": {
+        "thresholds": {
+          "val_f1_max": 0.8,
+          "val_f2_max": 0.45,
+          "val_ev100": 0.95
+        },
+        "fold_fingerprint": "6d48c8049bf1abfd3b1dd0fb"
+      },
+      "fold_3": {
+        "thresholds": {
+          "val_f1_max": 0.7,
+          "val_f2_max": 0.4,
+          "val_ev100": 0.775
+        },
+        "fold_fingerprint": "40528bc1b60fe592ee503495"
+      },
+      "fold_4": {
+        "thresholds": {
+          "val_f1_max": 0.7,
+          "val_f2_max": 0.5,
+          "val_ev100": 0.9
+        },
+        "fold_fingerprint": "46e037b8625268c493b21f59"
+      },
+      "fold_5": {
+        "thresholds": {
+          "val_f1_max": 0.65,
+          "val_f2_max": 0.55,
+          "val_ev100": 0.875
+        },
+        "fold_fingerprint": "d446ef36afa978b778d15e56"
+      }
+    },
+    "L1_overlap_weighted_bce": {
+      "fold_1": {
+        "thresholds": {
+          "val_f1_max": 0.6,
+          "val_f2_max": 0.2,
+          "historical_ref_0.45": 0.45,
+          "val_ev100": 0.8
+        },
+        "val_ev100_constraint_met": true,
+        "fold_fingerprint": "ca16d5e7a483aba57dfa9884",
+        "best_epoch": 26
+      },
+      "fold_2": {
+        "thresholds": {
+          "val_f1_max": 0.6,
+          "val_f2_max": 0.5,
+          "historical_ref_0.45": 0.45,
+          "val_ev100": 0.85
+        },
+        "val_ev100_constraint_met": true,
+        "fold_fingerprint": "0785a6d3ec4a9812d6c67946",
+        "best_epoch": 15
+      },
+      "fold_3": {
+        "thresholds": {
+          "val_f1_max": 0.6,
+          "val_f2_max": 0.35,
+          "historical_ref_0.45": 0.45,
+          "val_ev100": 0.775
+        },
+        "val_ev100_constraint_met": true,
+        "fold_fingerprint": "e0a44bebfb1f6c724d755345",
+        "best_epoch": 22
+      },
+      "fold_4": {
+        "thresholds": {
+          "val_f1_max": 0.45,
+          "val_f2_max": 0.35,
+          "historical_ref_0.45": 0.45,
+          "val_ev100": 0.775
+        },
+        "val_ev100_constraint_met": true,
+        "fold_fingerprint": "c858d1b3ed9528f3bbd526c2",
+        "best_epoch": 27
+      },
+      "fold_5": {
+        "thresholds": {
+          "val_f1_max": 0.6,
+          "val_f2_max": 0.3,
+          "historical_ref_0.45": 0.45,
+          "val_ev100": 0.85
+        },
+        "val_ev100_constraint_met": true,
+        "fold_fingerprint": "d11e16b0289c9276b51cd382",
+        "best_epoch": 14
+      }
+    },
+    "L2_focal": {
+      "fold_1": {
+        "thresholds": {
+          "val_f1_max": 0.5,
+          "val_f2_max": 0.4,
+          "historical_ref_0.45": 0.45,
+          "val_ev100": 0.6
+        },
+        "val_ev100_constraint_met": true,
+        "fold_fingerprint": "be967ef08d97e8fbfedae770",
+        "best_epoch": 9
+      },
+      "fold_2": {
+        "thresholds": {
+          "val_f1_max": 0.6,
+          "val_f2_max": 0.5,
+          "historical_ref_0.45": 0.45,
+          "val_ev100": 0.8
+        },
+        "val_ev100_constraint_met": true,
+        "fold_fingerprint": "2853282a16d4f6b9b675ed6f",
+        "best_epoch": 29
+      },
+      "fold_3": {
+        "thresholds": {
+          "val_f1_max": 0.55,
+          "val_f2_max": 0.45,
+          "historical_ref_0.45": 0.45,
+          "val_ev100": 0.525
+        },
+        "val_ev100_constraint_met": true,
+        "fold_fingerprint": "48062049e6f7a589730e4191",
+        "best_epoch": 26
+      },
+      "fold_4": {
+        "thresholds": {
+          "val_f1_max": 0.5,
+          "val_f2_max": 0.5,
+          "historical_ref_0.45": 0.45,
+          "val_ev100": 0.65
+        },
+        "val_ev100_constraint_met": true,
+        "fold_fingerprint": "1a515c8a65c86132c5f70743",
+        "best_epoch": 36
+      },
+      "fold_5": {
+        "thresholds": {
+          "val_f1_max": 0.6,
+          "val_f2_max": 0.5,
+          "historical_ref_0.45": 0.45,
+          "val_ev100": 0.725
+        },
+        "val_ev100_constraint_met": true,
+        "fold_fingerprint": "e6b6af2c7379f74887a4054d",
+        "best_epoch": 40
+      }
+    },
+    "L3_overlap_weighted_focal": {
+      "fold_1": {
+        "thresholds": {
+          "val_f1_max": 0.5,
+          "val_f2_max": 0.4,
+          "historical_ref_0.45": 0.45,
+          "val_ev100": 0.55
+        },
+        "val_ev100_constraint_met": true,
+        "fold_fingerprint": "996320dffc908db3bf6f3570",
+        "best_epoch": 8
+      },
+      "fold_2": {
+        "thresholds": {
+          "val_f1_max": 0.55,
+          "val_f2_max": 0.4,
+          "historical_ref_0.45": 0.45,
+          "val_ev100": 0.75
+        },
+        "val_ev100_constraint_met": true,
+        "fold_fingerprint": "d817b9924fe7e8ee14b3b5d1",
+        "best_epoch": 17
+      },
+      "fold_3": {
+        "thresholds": {
+          "val_f1_max": 0.55,
+          "val_f2_max": 0.4,
+          "historical_ref_0.45": 0.45,
+          "val_ev100": 0.625
+        },
+        "val_ev100_constraint_met": true,
+        "fold_fingerprint": "ff99edb1157c4989b007f365",
+        "best_epoch": 27
+      },
+      "fold_4": {
+        "thresholds": {
+          "val_f1_max": 0.55,
+          "val_f2_max": 0.4,
+          "historical_ref_0.45": 0.45,
+          "val_ev100": 0.65
+        },
+        "val_ev100_constraint_met": true,
+        "fold_fingerprint": "d12d8d1d2fab5896c993ec4a",
+        "best_epoch": 30
+      },
+      "fold_5": {
+        "thresholds": {
+          "val_f1_max": 0.5,
+          "val_f2_max": 0.4,
+          "historical_ref_0.45": 0.45,
+          "val_ev100": 0.575
+        },
+        "val_ev100_constraint_met": true,
+        "fold_fingerprint": "ca51010e57ecc4c14ccf34b7",
+        "best_epoch": 40
+      }
+    }
+  }
+}

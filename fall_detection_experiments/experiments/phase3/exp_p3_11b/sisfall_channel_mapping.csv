@@ -1,0 +1,9 @@
+channel_index,weda_channel_name,sisfall_source_sensor,sisfall_raw_col_index,raw_adc_bits,raw_full_scale,conversion_formula_to_si,si_unit,axis_transformation,notes
+0,accel_x,ADXL345,0,13,+-16g,"raw * (32.0 / 8192.0) * 9.80665",m/s^2,none,"Waist-mounted board X axis; no synthetic rotation to wrist frame"
+1,accel_y,ADXL345,1,13,+-16g,"raw * (32.0 / 8192.0) * 9.80665",m/s^2,none,"Waist-mounted board Y axis; no synthetic rotation to wrist frame"
+2,accel_z,ADXL345,2,13,+-16g,"raw * (32.0 / 8192.0) * 9.80665",m/s^2,none,"Waist-mounted board Z axis; no synthetic rotation to wrist frame"
+3,gyro_x,ITG3200,3,16,+-2000 deg/s,"raw * (4000.0 / 65536.0) * (pi / 180.0)",rad/s,none,"Waist-mounted board X angular rate; no synthetic rotation"
+4,gyro_y,ITG3200,4,16,+-2000 deg/s,"raw * (4000.0 / 65536.0) * (pi / 180.0)",rad/s,none,"Waist-mounted board Y angular rate; no synthetic rotation"
+5,gyro_z,ITG3200,5,16,+-2000 deg/s,"raw * (4000.0 / 65536.0) * (pi / 180.0)",rad/s,none,"Waist-mounted board Z angular rate; no synthetic rotation"
+6,A,Derived (ADXL345),derived,NA,NA,"sqrt(accel_x^2 + accel_y^2 + accel_z^2)",m/s^2,rotation_invariant,"Computed AFTER 200->50 Hz anti-aliased decimation"
+7,G,Derived (ITG3200),derived,NA,NA,"sqrt(gyro_x^2 + gyro_y^2 + gyro_z^2)",rad/s,rotation_invariant,"Computed AFTER 200->50 Hz anti-aliased decimation"

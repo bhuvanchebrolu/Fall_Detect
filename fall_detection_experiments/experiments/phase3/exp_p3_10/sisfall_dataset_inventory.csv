@@ -1,0 +1,9 @@
+category,item,verified_specification,local_availability,compatibility_status
+Local Files,SisFall directory (data/sisfall/),Not present locally (only weda-dataset and UP-Fall CompleteDataSet.csv exist in data/),Missing locally,Requires download before evaluation
+Subjects,Total / Young / Elderly,38 total: 23 young (19-30 yrs) + 15 elderly (60-75 yrs; 1 elderly Judo expert simulated falls),Documented,Excellent demographic diversity
+Sensors,Accelerometer + Gyroscope,ADXL345 (±16g 13-bit) + MMA8451Q (±8g 14-bit) + ITG3200 (±2000 deg/s 16-bit),Documented,Full 6-axis IMU available
+Placement,Body Location,Waist (belt-mounted embedded Freescale Kinetis MKL25Z128VLK4),Documented,INCOMPATIBLE with wrist placement (cross-location shift)
+Sampling,Frequency & Timestamps,200 Hz uniform hardware-timed; 9-col semicolon-separated .txt files (no explicit timestamp col),Documented,Exact 4x anti-aliased decimation (200->50 Hz) valid
+Units,Native ADC -> SI Conversion,ADXL345: raw*(32/8192)*9.80665 m/s^2; ITG3200: raw*(4000/65536)*(pi/180) rad/s,Documented,100% physically valid SI conversion
+Recordings,Total Files / Falls / ADLs,4505 files total: 1798 falls (15 types, 15s each) + 2707 ADLs (19 types, 12-100s, ~12+ hr),Documented,Trial-level labels only (no exact fall onset timestamps)
+Saturation,Dynamic Range vs WEDA,ADXL345 ±16g vs WEDA Fitbit Sense ±4g clip (±39.2 m/s^2),Documented,Wider headroom; test native + ±4g-clipped sensitivity

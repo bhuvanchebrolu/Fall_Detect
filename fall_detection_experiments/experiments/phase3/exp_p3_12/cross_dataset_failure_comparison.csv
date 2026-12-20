@@ -1,0 +1,5 @@
+failure_mode,weda_exp_p3_07,sisfall_exp_p3_11c,shared_or_waist_specific
+"High-impact vertical/locomotion ADLs (fast stairs, jumping, quick sit)",Present: D08/D05/D09/D07 form the residual FP tail (18.74 ep/hr at ev100),Severe on young-only D06 (294 ep/hr) & D19 (308 ep/hr); routine ADLs 96-100% spec,"Shared mechanism, amplified by SisFall vigorous ADL protocol"
+Low-impact / controlled / seated falls,Rare: only 2/350 falls missed at ev100 (99.43% recall),"Prominent: F13 seated faint (73.3%), F10/F11 chair falls (80.3-80.8%), SE06 Judo breakfalls (65.6%)",Waist-amplified (lower peak gyro/bracing jerk at waist vs wrist)
+Routine walking / jogging / slow transitions,"Very clean (median p=0.0014, 0.08% >=0.90)","Very clean (D01-D04, D07, D12, D15-D16: 96.1-100% spec, 0-2.6 ep/hr)",Shared strength across both placements
+Dynamic range saturation (+-4g vs +-16g),Fitbit Sense clips at +-4g on hard impacts,+-4g ablation changed recall by -0.0002 & FA/hr by -0.03 (negligible),Not a driver of cross-location degradation
